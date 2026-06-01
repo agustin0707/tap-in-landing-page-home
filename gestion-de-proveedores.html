@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Proveedores — Tap In Connect</title>
+  <meta name="description" content="La administración ve todo. En tiempo real. Tap In Connect Proveedores digitaliza limpieza por sectores, reportes de infraestructura y desempeño de proveedores." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20260520b" />
+  <link rel="stylesheet" href="css/product-page.css?v=20260520b" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="nav-shield" aria-hidden="true"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <span class="nav-glass-sheen" aria-hidden="true"></span>
+      <span class="nav-glass-grain" aria-hidden="true"></span>
+      <a href="index.html" class="nav-logo" aria-label="Tap In — inicio">
+        <span class="nav-wordmark" role="img" aria-label="tap in"></span>
+      </a>
+      <ul class="nav-links">
+        <li class="nav-li nav-li--has-dd">
+          <button type="button" class="nav-link nav-link--toggle" aria-haspopup="true" aria-expanded="false" id="navSolucionesTrigger">
+            <span>Soluciones</span>
+            <svg class="nav-chev" width="10" height="10" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="navSolucionesTrigger">
+            <a class="nav-dd-item" href="comedor-escolar.html" role="menuitem">Comedor Escolar</a>
+            <a class="nav-dd-item" href="centro-de-padres.html" role="menuitem">Centro de Padres</a>
+            <a class="nav-dd-item" href="gestion-de-proveedores.html" role="menuitem">Gestión de Proveedores</a>
+            <a class="nav-dd-item" href="ligas-y-talleres.html" role="menuitem">Talleres y Ligas</a>
+          </div>
+        </li>
+        <li class="nav-li"><a href="index.html#colegios" class="nav-link">Comunidad</a></li>
+        <li class="nav-li nav-li--divider" aria-hidden="true"></li>
+        <li class="nav-li nav-li--empresa"><a href="empresa.html" class="nav-link">Empresa</a></li>
+        <li class="btn-nav-mobile-wrap"><a href="#demo" class="btn-nav-mobile">Agenda una demo gratis</a></li>
+      </ul>
+      <div class="nav-cta-group">
+        <div class="nav-li nav-li--has-dd nav-cta-ingresar">
+          <button type="button" class="nav-link nav-link--toggle" id="navIngresarTrigger" aria-haspopup="true" aria-expanded="false">
+            <span>Ingresar</span>
+            <svg class="nav-chev" width="10" height="10" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="navIngresarTrigger">
+            <a class="nav-dd-item" href="https://colegios.tapin.cl/admin/login" target="_blank" rel="noopener" role="menuitem">Portal Administrativo</a>
+            <a class="nav-dd-item" href="https://colegios.tapin.cl/" target="_blank" rel="noopener" role="menuitem">Ingresa como Apoderado</a>
+          </div>
+        </div>
+        <a href="#demo" class="btn-nav"><span>Agenda una demo gratis</span></a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main class="pp-shell pp-shell--prov">
+
+    <!-- HERO -->
+    <section class="pp-hero">
+      <div class="container">
+        <a href="index.html#productos" class="pp-back">
+          <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 7H2M2 7L6.5 2.5M2 7L6.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Volver a los 4 módulos
+        </a>
+
+        <div class="pp-hero-grid">
+          <div class="pp-hero-text">
+            <span class="pp-badge">
+              <span class="pp-badge-dot"></span>
+              Módulo · Gestión de Proveedores
+            </span>
+            <h1 class="pp-hero-headline">
+              La administración <span class="hl">ve todo.</span><br />
+              En tiempo real.
+            </h1>
+            <p class="pp-hero-tagline">
+              Tap In Connect Proveedores da a la administración <strong>visibilidad en tiempo real sobre todo lo que ocurre en el colegio</strong>: limpieza por sectores, mantención de infraestructura, desempeño de proveedores. Sin llamadas, sin reclamos perdidos, sin contratos renovados a ciegas.
+            </p>
+            <div class="pp-hero-cta">
+              <a class="pp-btn pp-btn--primary" href="#demo">
+                Agenda demo del módulo
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="pp-btn pp-btn--ghost" href="#mockups">Ver cómo se opera</a>
+            </div>
+            <div class="pp-hero-meta">
+              <span class="pp-hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                Control visual inmediato
+              </span>
+              <span class="pp-hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                Cada reclamo con dueño y estado
+              </span>
+              <span class="pp-hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                Historial real para renovar contratos
+              </span>
+            </div>
+          </div>
+
+          <div class="pp-hero-mock">
+            <div class="pp-mock-placeholder" data-product-img="prov-hero-qr">
+              <span class="pp-mock-placeholder-tag">Gesto central · QR + check</span>
+              <span class="pp-mock-placeholder-title">Proveedor escanea. Administración ve.</span>
+              <span class="pp-mock-placeholder-sub">"✅ Laboratorio completado · 11:02 AM". El administrador no llama a preguntar — abre el panel y sabe.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pp-bullets">
+          <div class="pp-bullet">
+            <span class="pp-bullet-check"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <p>El proveedor marca sectores desde el celular. La administración ve el progreso en tiempo real.</p>
+          </div>
+          <div class="pp-bullet">
+            <span class="pp-bullet-check"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <p>Cualquier reclamo de infraestructura queda registrado y asignado hasta que se soluciona.</p>
+          </div>
+          <div class="pp-bullet">
+            <span class="pp-bullet-check"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <p>Al renovar un contrato, tienes datos. No memoria.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDIENCIA -->
+    <section class="pp-section pp-section--tight pp-section--alt">
+      <div class="container">
+        <div class="pp-section-head">
+          <span class="pp-kicker">Para quién</span>
+          <h2 class="pp-section-title">Para quien <span class="hl">responde por el colegio entero</span></h2>
+          <p class="pp-section-lead">Una herramienta institucional, no emocional. Control y trazabilidad, sin presentaciones genéricas.</p>
+        </div>
+
+        <div class="pp-audience">
+          <article class="pp-audience-card pp-audience-card--primary">
+            <span class="pp-audience-role"><span class="pp-audience-role-dot"></span>Lector primario</span>
+            <h3 class="pp-audience-title">El jefe de administración o director del colegio</h3>
+            <p class="pp-audience-text">
+              La persona responsable de que el colegio funcione operativamente. Coordina proveedores de aseo, mantención, seguridad, infraestructura. <strong>Su mayor frustración es no saber qué está pasando hasta que alguien le reporta un problema, que siempre es tarde.</strong> No necesita que le expliquen mucho: necesita ver que el sistema funciona.
+            </p>
+          </article>
+          <article class="pp-audience-card">
+            <span class="pp-audience-role"><span class="pp-audience-role-dot"></span>Lector secundario</span>
+            <h3 class="pp-audience-title">Los proveedores mismos</h3>
+            <p class="pp-audience-text">
+              Operadores de aseo, mantención, infraestructura. <strong>Necesitan una herramienta simple de usar en el campo:</strong> escanear un QR y marcar como completado. Sin app compleja, sin burocracia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOCKUPS · centrales (más peso que problemas) -->
+    <section class="pp-section" id="mockups">
+      <div class="container">
+        <div class="pp-section-head">
+          <span class="pp-kicker">Cómo se ve</span>
+          <h2 class="pp-section-title">La funcionalidad <span class="hl">se entiende de un vistazo</span></h2>
+          <p class="pp-section-lead">Tres pantallas, tres responsables, tres momentos del día: el proveedor escanea, la administración monitorea, cualquier docente reporta.</p>
+        </div>
+
+        <div class="pp-mocks pp-mocks--featured">
+          <article class="pp-mock pp-mock--featured">
+            <span class="pp-mock-tag"><span class="pp-mock-tag-num">01</span> Check-in QR · proveedor</span>
+            <h3 class="pp-mock-title">Escanear el QR del sector. Marcar como completado.</h3>
+            <p class="pp-mock-desc">El gesto más simple del módulo: cámara del celular enfocando el QR del sector + confirmación de "✅ Laboratorio completado — 11:02 AM". No requiere formación técnica.</p>
+            <div class="pp-mock-frame" data-product-img="prov-mock-qr">
+              <div class="pp-mock-frame-label">
+                <span class="pp-mock-frame-label-tag">Vista proveedor</span>
+                <span class="pp-mock-frame-label-text">Cámara enfocando QR + pantalla de confirmación con hora y nombre</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pp-mock">
+            <span class="pp-mock-tag"><span class="pp-mock-tag-num">02</span> Panel · administración</span>
+            <h3 class="pp-mock-title">Sectores del colegio en tiempo real</h3>
+            <p class="pp-mock-desc">Verde = completado. Rojo / gris = pendiente. Hora del último check-in por sector. Sin hacer una llamada, sabe qué está pasando en el colegio.</p>
+            <div class="pp-mock-frame" data-product-img="prov-mock-panel">
+              <div class="pp-mock-frame-label">
+                <span class="pp-mock-frame-label-tag">Dashboard · admin</span>
+                <span class="pp-mock-frame-label-text">Grid de sectores con estado + última actualización</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pp-mock">
+            <span class="pp-mock-tag"><span class="pp-mock-tag-num">03</span> Reporte de incidencia</span>
+            <h3 class="pp-mock-title">Reclamo con dueño, estado y foto</h3>
+            <p class="pp-mock-desc">Un profesor reporta el problema. El sistema crea la tarea, la asigna al proveedor, y el profesor recibe notificación cuando está solucionado. Nada se pierde.</p>
+            <div class="pp-mock-frame" data-product-img="prov-mock-reclamo">
+              <div class="pp-mock-frame-label">
+                <span class="pp-mock-frame-label-tag">Reporte + cierre</span>
+                <span class="pp-mock-frame-label-text">Formulario simple + vista de tarea asignada + notificación de solución</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMAS · con ejemplo concreto -->
+    <section class="pp-section pp-section--alt">
+      <div class="container">
+        <div class="pp-section-head">
+          <span class="pp-kicker">Los 3 problemas reales</span>
+          <h2 class="pp-section-title">Para que <span class="hl">renovar un contrato deje de ser un acto de fe</span></h2>
+          <p class="pp-section-lead">Tres dolores concretos del jefe de administración: el aseo invisible, el reclamo perdido, el contrato renovado sin datos.</p>
+        </div>
+
+        <div class="pp-problems">
+
+          <article class="pp-problem">
+            <header class="pp-problem-head">
+              <span class="pp-problem-num">Problema 01</span>
+              <h3 class="pp-problem-title">No hay forma de verificar qué sectores completó el proveedor de limpieza</h3>
+            </header>
+            <div class="pp-problem-body">
+              <div>
+                <span class="pp-problem-col-label"><span class="pp-problem-col-label-dot"></span>Lo que pasa hoy</span>
+                <p class="pp-problem-text pp-problem-text--muted">
+                  El colegio contrata un proveedor de aseo que debe cubrir distintos sectores: aulas, baños, laboratorios, sala de profesores, etc. <strong>El seguimiento es verbal. El proveedor dice que limpió todo.</strong> Si hay un reclamo de un profesor, no hay registro para verificar.
+                </p>
+                <ul class="pp-symptoms">
+                  <li>Reclamos de profesores sobre sectores que "no fueron limpiados hoy" sin forma de verificar</li>
+                  <li>Discusiones con el proveedor sin evidencia</li>
+                  <li>Imposible saber si el servicio se está cumpliendo a cabalidad semana a semana</li>
+                </ul>
+              </div>
+              <div class="pp-problem-solution">
+                <span class="pp-problem-col-label pp-problem-col-label--solution"><span class="pp-problem-col-label-dot"></span>Solución Tap In</span>
+                <p class="pp-problem-text">
+                  Cada sector tiene un código QR. El proveedor escanea el QR al completar ese sector. La administración ve el progreso en tiempo real desde su panel: <strong>qué sectores están limpios, cuáles están pendientes, a qué hora se completaron.</strong>
+                </p>
+                <div class="pp-feat-tag">
+                  <strong>Ejemplo concreto</strong>
+                  El jefe de administración abre su panel a las 11 AM y ve que el proveedor de aseo completó 7 de 9 sectores: faltan la sala de profesores y el laboratorio. Le manda un mensaje directo desde el sistema. A las 11:30 los dos sectores están marcados como completados.
+                </div>
+                <div class="pp-feat-tag" style="margin-top:10px;">
+                  <strong>Funcionalidad</strong>
+                  QR por sector + check-in del proveedor en tiempo real + panel de progreso + alertas configurables si un sector no se marca antes de cierta hora.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pp-problem">
+            <header class="pp-problem-head">
+              <span class="pp-problem-num">Problema 02</span>
+              <h3 class="pp-problem-title">Los reclamos de infraestructura se pierden sin seguimiento</h3>
+            </header>
+            <div class="pp-problem-body">
+              <div>
+                <span class="pp-problem-col-label"><span class="pp-problem-col-label-dot"></span>Lo que pasa hoy</span>
+                <p class="pp-problem-text pp-problem-text--muted">
+                  Cuando se rompe algo en el colegio —una silla, una ventana, un grifo— alguien lo reporta por WhatsApp o de forma verbal. <strong>Ese reporte puede perderse, quedarse sin respuesta, o ser atendido semanas después</strong> sin que quien lo reportó sepa qué pasó.
+                </p>
+                <ul class="pp-symptoms">
+                  <li>Profesores que reportan el mismo problema más de una vez porque no hubo respuesta</li>
+                  <li>Reclamos que llegan a la administración sin saber si ya están en proceso</li>
+                  <li>Proveedor de mantención que no tiene registro de lo que debe atender</li>
+                </ul>
+              </div>
+              <div class="pp-problem-solution">
+                <span class="pp-problem-col-label pp-problem-col-label--solution"><span class="pp-problem-col-label-dot"></span>Solución Tap In</span>
+                <p class="pp-problem-text">
+                  Cualquier persona (docente, funcionario) reporta un problema de infraestructura desde el sistema. El proveedor o encargado recibe la tarea, la atiende, y <strong>marca "solucionado" con evidencia.</strong> La administración tiene un historial completo de todos los reportes y sus estados.
+                </p>
+                <div class="pp-feat-tag">
+                  <strong>Ejemplo concreto</strong>
+                  Un profesor reporta que la ventana del aula 12 está rota. El sistema le asigna la tarea al proveedor de mantención. El proveedor la soluciona al día siguiente y adjunta una foto. El profesor recibe notificación de que fue resuelta. La administración tiene el registro completo con fechas.
+                </div>
+                <div class="pp-feat-tag" style="margin-top:10px;">
+                  <strong>Funcionalidad</strong>
+                  Reporte de incidencias desde cualquier usuario + asignación al proveedor responsable + trazabilidad del estado + evidencia fotográfica adjunta + historial por sector.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pp-problem">
+            <header class="pp-problem-head">
+              <span class="pp-problem-num">Problema 03</span>
+              <h3 class="pp-problem-title">No hay registro histórico del trabajo de los proveedores</h3>
+            </header>
+            <div class="pp-problem-body">
+              <div>
+                <span class="pp-problem-col-label"><span class="pp-problem-col-label-dot"></span>Lo que pasa hoy</span>
+                <p class="pp-problem-text pp-problem-text--muted">
+                  Cuando llega el momento de renovar un contrato o evaluar el desempeño de un proveedor, la administración no tiene datos concretos. ¿Cuántas veces llegó tarde? ¿Cuántos sectores dejó sin completar? <strong>La evaluación es subjetiva y basada en memoria.</strong>
+                </p>
+                <ul class="pp-symptoms">
+                  <li>Renovar contratos basados en "nos parece que cumple bien" sin datos reales</li>
+                  <li>No poder justificar cambio de proveedor si hay reclamos pero no hay registro</li>
+                  <li>Discusiones sobre el desempeño sin evidencia objetiva</li>
+                </ul>
+              </div>
+              <div class="pp-problem-solution">
+                <span class="pp-problem-col-label pp-problem-col-label--solution"><span class="pp-problem-col-label-dot"></span>Solución Tap In</span>
+                <p class="pp-problem-text">
+                  El sistema genera automáticamente el historial de cada proveedor: días trabajados, sectores completados, tiempos de respuesta a reportes, incidencias. <strong>Ese historial está disponible en cualquier momento.</strong>
+                </p>
+                <div class="pp-feat-tag">
+                  <strong>Ejemplo concreto</strong>
+                  En julio, la administración revisa el desempeño del proveedor de aseo para la renovación de contrato. El panel muestra: 97% de sectores completados a tiempo en los últimos 4 meses, 2 reportes de reclamo resueltos en menos de 24 horas. La decisión de renovar se toma con datos.
+                </div>
+                <div class="pp-feat-tag" style="margin-top:10px;">
+                  <strong>Funcionalidad</strong>
+                  Historial automático por proveedor + métricas de cumplimiento + tasa de completitud de sectores + tiempo promedio de respuesta + exportable en PDF.
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MÓDULOS -->
+    <section class="pp-section">
+      <div class="container">
+        <div class="pp-section-head">
+          <span class="pp-kicker">Módulos del producto</span>
+          <h2 class="pp-section-title">Tres bloques. <span class="hl">Una sola operación.</span></h2>
+        </div>
+
+        <div class="pp-modules">
+          <article class="pp-module">
+            <span class="pp-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="M15 15h2v2h-2zM19 15h2v2h-2zM15 19h2v2h-2zM19 19h2v2h-2z"/></svg>
+            </span>
+            <h3 class="pp-module-name">Control de Aseo</h3>
+            <p class="pp-module-desc">Sectores completados en tiempo real.</p>
+            <ul class="pp-module-feats">
+              <li>QR por sector</li>
+              <li>Panel de progreso en vivo</li>
+              <li>Alertas de atraso configurables</li>
+            </ul>
+          </article>
+
+          <article class="pp-module">
+            <span class="pp-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>
+            </span>
+            <h3 class="pp-module-name">Incidencias</h3>
+            <p class="pp-module-desc">Cada reclamo tiene un dueño y un estado.</p>
+            <ul class="pp-module-feats">
+              <li>Reporte desde cualquier usuario</li>
+              <li>Asignación automática al proveedor</li>
+              <li>Evidencia fotográfica adjunta</li>
+              <li>Notificación de cierre al solicitante</li>
+            </ul>
+          </article>
+
+          <article class="pp-module">
+            <span class="pp-module-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="3.5" height="8" rx="1"/><rect x="10.25" y="8" width="3.5" height="13" rx="1"/><rect x="17.5" y="3" width="3.5" height="18" rx="1"/></svg>
+            </span>
+            <h3 class="pp-module-name">Historial de Proveedores</h3>
+            <p class="pp-module-desc">Datos para decidir, no intuición.</p>
+            <ul class="pp-module-feats">
+              <li>Métricas de cumplimiento por proveedor</li>
+              <li>Tiempo promedio de respuesta</li>
+              <li>Reporte exportable para renovaciones</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALLOUT -->
+    <section class="pp-section pp-section--tight">
+      <div class="container">
+        <div class="pp-callout">
+          <span class="pp-callout-kicker">Control · sin llamadas</span>
+          <p class="pp-callout-text">
+            "¿Está limpio el laboratorio?<br /><em>Ahora lo sabes sin preguntar.</em>"
+          </p>
+          <p class="pp-callout-attribution">Cada proveedor · cada sector · cada tarea — todo en un panel</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Explorar más" section · pp-final removed (Diego, reunión 19/05/2026) -->
+    <section class="pp-section">
+      <div class="container">
+        <div style="margin-top:0;">
+          <div class="pp-section-head pp-section-head--left" style="margin-bottom:18px;">
+            <span class="pp-kicker">Explorar más</span>
+            <h3 style="font-size:20px;font-weight:600;color:var(--c-text);margin:0;">Los otros tres módulos de Connect</h3>
+          </div>
+          <div class="pp-others">
+            <a class="pp-other" href="comedor-escolar.html">
+              <span class="pp-other-tag">Casino</span>
+              <span class="pp-other-name">Comedor sin papel ni efectivo</span>
+              <span class="pp-other-arrow">Ver módulo <svg viewBox="0 0 14 14" fill="none"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <a class="pp-other" href="centro-de-padres.html">
+              <span class="pp-other-tag">Centro de Padres</span>
+              <span class="pp-other-name">El CPA profesionalizado · sin Excel</span>
+              <span class="pp-other-arrow">Ver módulo <svg viewBox="0 0 14 14" fill="none"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <a class="pp-other" href="ligas-y-talleres.html">
+              <span class="pp-other-tag">Ligas / Talleres</span>
+              <span class="pp-other-name">Del cuaderno a la app</span>
+              <span class="pp-other-arrow">Ver módulo <svg viewBox="0 0 14 14" fill="none"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BG DARK STACK -->
+  <div class="bg-dark-stack">
+
+  <!-- FORMULARIO DEMO -->
+  <section class="section-contacto" id="demo" data-nav-theme="dark">
+    <div class="contacto-bg">
+      <div class="contacto-orb contacto-orb--1"></div>
+      <div class="contacto-orb contacto-orb--2"></div>
+      <div class="contacto-grid"></div>
+    </div>
+    <div class="container">
+      <div class="contacto-inner">
+        <div class="contacto-left">
+          <span class="section-kicker kicker-light"><span class="kicker-dot"></span> Demo del módulo Gestión</span>
+          <h2 class="contacto-title">¿Quieres ver Tap In<br />en tu administración?</h2>
+          <p class="contacto-subhead">30 minutos. Sin compromiso. Te mostramos el módulo Gestión de Proveedores en vivo, adaptado a tu colegio.</p>
+          <ol class="contacto-steps">
+            <li class="contacto-step"><span class="step-num">01</span><div class="step-body"><strong>Cuéntanos sobre tu colegio</strong><span>Te respondemos en menos de 24 horas hábiles.</span></div></li>
+            <li class="contacto-step"><span class="step-num">02</span><div class="step-body"><strong>Demo personalizada de 30 min</strong><span>Vía Google Meet, sin presentaciones genéricas.</span></div></li>
+            <li class="contacto-step"><span class="step-num">03</span><div class="step-body"><strong>Decides a tu ritmo</strong><span>Sin contratos forzados ni costos ocultos.</span></div></li>
+          </ol>
+          <div class="contacto-trust">
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> Sin compromisos</div>
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> Respuesta en menos de 24 horas</div>
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> Tu información es confidencial</div>
+          </div>
+        </div>
+
+        <div class="contacto-right">
+          <div class="form-card">
+            <div class="form-card-glow" aria-hidden="true"></div>
+            <div class="form-card-corner form-card-corner--tl" aria-hidden="true"></div>
+            <div class="form-card-corner form-card-corner--br" aria-hidden="true"></div>
+            <div class="form-card-header">
+              <span class="form-badge"><span class="form-badge-pulse" aria-hidden="true"></span> Cupos disponibles esta semana</span>
+              <h3 class="form-card-title">Reserva tu demo</h3>
+              <p class="form-card-sub">Toma 1 minuto. Te respondemos hoy.</p>
+            </div>
+            <form class="demo-form" id="demoForm" action="https://formsubmit.co/ajax/agus.avendano@gmail.com" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="Nueva solicitud de demo · Gestión — Tap In Landing">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="modulo" value="Gestión de Proveedores">
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo institucional</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></span>
+                  <input type="email" id="email" name="email" placeholder="director@colegio.cl" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="colegio">Nombre del colegio</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/><path d="M10 11h0M14 11h0"/></svg></span>
+                  <input type="text" id="colegio" name="colegio" placeholder="Colegio XYZ" autocomplete="organization" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cargoTrigger">Cargo</label>
+                <div class="custom-select" id="cargoSelect" data-placeholder="Selecciona tu cargo">
+                  <button type="button" class="custom-select-trigger" id="cargoTrigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cargoTrigger">
+                    <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>
+                    <span class="custom-select-value">Selecciona tu cargo</span>
+                    <span class="input-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+                  </button>
+                  <ul class="custom-select-options" role="listbox" aria-labelledby="cargoTrigger" tabindex="-1">
+                    <li class="custom-select-option" role="option" data-value="Jefe/a de administración" tabindex="-1"><span class="option-text">Jefe/a de administración</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Director/a" tabindex="-1"><span class="option-text">Director/a</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Coordinador/a de operaciones" tabindex="-1"><span class="option-text">Coordinador/a de operaciones</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Otro" tabindex="-1"><span class="option-text">Otro</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                  </ul>
+                  <input type="hidden" id="cargo" name="cargo" required value="">
+                </div>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <span class="btn-submit-shine" aria-hidden="true"></span>
+                <span class="btn-submit-label">Quiero ver la demo</span>
+                <span class="btn-submit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg></span>
+                <span class="btn-submit-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-error" id="formError" role="alert" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span class="form-error-text">Hubo un problema enviando el formulario. Inténtalo de nuevo.</span></p>
+              <p class="form-micro"><svg class="form-micro-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Tu información viaja cifrada. No la compartimos.</p>
+            </form>
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              <div class="success-icon" aria-hidden="true"><svg class="success-svg" viewBox="0 0 64 64"><circle class="success-circle" cx="32" cy="32" r="28"/><path class="success-check" d="M19 33 l9 9 l17 -18"/></svg></div>
+              <h3>¡Listo! Te contactamos pronto.</h3>
+              <p>Recibirás un correo de confirmación en los próximos minutos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" data-nav-theme="dark">
+    <div class="footer-bg" aria-hidden="true">
+      <div class="footer-dots"></div><div class="footer-divider"></div><div class="footer-beam"></div><div class="footer-horizon"></div>
+    </div>
+    <div class="container footer-inner">
+      <div class="footer-col footer-col--brand">
+        <a href="index.html" class="footer-brand" aria-label="Tap In — inicio"><img src="img/wordmark_tapin.svg" alt="tap in" class="footer-wordmark" /></a>
+        <p class="footer-tagline">La plataforma que conecta directores, apoderados, alumnos y colaboradores en un solo ecosistema.</p>
+        <div class="footer-locale"><span class="locale-dot" aria-hidden="true"></span> Hecho en Chile · Operando en LATAM</div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Soluciones</h4>
+        <a class="footer-link" href="comedor-escolar.html">Casino · Comedor</a>
+        <a class="footer-link" href="centro-de-padres.html">Centro de Padres</a>
+        <a class="footer-link" href="ligas-y-talleres.html">Ligas y Talleres</a>
+        <a class="footer-link" href="gestion-de-proveedores.html">Gestión de Proveedores</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Empresa</h4>
+        <a class="footer-link" href="empresa.html">Sobre Tap In</a>
+        <a class="footer-link" href="empresa.html#equipo">Equipo</a>
+        <a class="footer-link" href="index.html#colegios">Casos</a>
+        <a class="footer-link" href="index.html#objeciones">Preguntas frecuentes</a>
+        <a class="footer-link" href="#demo">Solicitar demo</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Contacto</h4>
+        <a class="footer-link" href="mailto:hola@tapin.cl">hola@tapin.cl</a>
+        <a class="footer-link" href="#demo">Agenda una llamada</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copy">© 2026 Tap In SpA. Todos los derechos reservados.</span>
+        <div class="footer-legal"><a href="#">Términos</a><span aria-hidden="true">·</span><a href="privacidad.html">Privacidad</a><span aria-hidden="true">·</span><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  </div><!-- /.bg-dark-stack -->
+
+  <script src="js/main.js?v=20260520b"></script>
+</body>
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comedor Escolar — Tap In Connect</title>
+  <meta name="description" content="El comedor funciona solo y el operador puede respirar. Tap In Connect digitaliza el Comedor Escolar: pagos que se concilian solos, validación en tiempo real y cero deuda al cierre." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20260520b" />
+  <link rel="stylesheet" href="css/product-page.css?v=20260601d" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="nav-shield" aria-hidden="true"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <span class="nav-glass-sheen" aria-hidden="true"></span>
+      <span class="nav-glass-grain" aria-hidden="true"></span>
+      <a href="index.html" class="nav-logo" aria-label="Tap In — inicio">
+        <span class="nav-wordmark" role="img" aria-label="tap in"></span>
+      </a>
+      <ul class="nav-links">
+        <li class="nav-li nav-li--has-dd">
+          <button type="button" class="nav-link nav-link--toggle" aria-haspopup="true" aria-expanded="false" id="navSolucionesTrigger">
+            <span>Soluciones</span>
+            <svg class="nav-chev" width="10" height="10" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="navSolucionesTrigger">
+            <a class="nav-dd-item" href="comedor-escolar.html" role="menuitem">Comedor Escolar</a>
+            <a class="nav-dd-item" href="centro-de-padres.html" role="menuitem">Centro de Padres</a>
+            <a class="nav-dd-item" href="gestion-de-proveedores.html" role="menuitem">Gestión de Proveedores</a>
+            <a class="nav-dd-item" href="ligas-y-talleres.html" role="menuitem">Talleres y Ligas</a>
+          </div>
+        </li>
+        <li class="nav-li"><a href="index.html#colegios" class="nav-link">Comunidad</a></li>
+        <li class="nav-li nav-li--divider" aria-hidden="true"></li>
+        <li class="nav-li nav-li--empresa"><a href="empresa.html" class="nav-link">Empresa</a></li>
+        <li class="btn-nav-mobile-wrap"><a href="#demo" class="btn-nav-mobile">Agenda una demo gratis</a></li>
+      </ul>
+      <div class="nav-cta-group">
+        <div class="nav-li nav-li--has-dd nav-cta-ingresar">
+          <button type="button" class="nav-link nav-link--toggle" id="navIngresarTrigger" aria-haspopup="true" aria-expanded="false">
+            <span>Ingresar</span>
+            <svg class="nav-chev" width="10" height="10" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="navIngresarTrigger">
+            <a class="nav-dd-item" href="https://colegios.tapin.cl/admin/login" target="_blank" rel="noopener" role="menuitem">Portal Administrativo</a>
+            <a class="nav-dd-item" href="https://colegios.tapin.cl/" target="_blank" rel="noopener" role="menuitem">Ingresa como Apoderado</a>
+          </div>
+        </div>
+        <a href="#demo" class="btn-nav">
+          <span>Agenda una demo gratis</span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="pp-shell pp-shell--casino">
+
+    <!-- ═══════════════════════════════════════════
+         1 · HERO
+    ════════════════════════════════════════════ -->
+    <section class="pp-hero">
+      <div class="container">
+        <a href="index.html#productos" class="pp-back pp-reveal">
+          <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 7H2M2 7L6.5 2.5M2 7L6.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Volver a los 4 módulos
+        </a>
+
+        <div class="pp-hero-grid">
+          <div class="pp-hero-text">
+            <span class="pp-badge pp-reveal">
+              <span class="pp-badge-dot"></span>
+              Módulo · Comedor Escolar
+            </span>
+            <h1 class="pp-hero-headline pp-reveal pp-reveal--delay1">
+              <span class="hl-bright">El comedor funciona solo</span><br />
+              <span class="hl-light">y el operador</span> <span class="hl">puede respirar</span>
+            </h1>
+            <p class="pp-hero-tagline pp-reveal pp-reveal--delay2">
+              Cada pago se concilia solo, cada consumo se cuenta solo.<br />
+              <strong>El cierre del día llega cuadrado — sin papel ni deuda.</strong>
+            </p>
+            <div class="pp-hero-cta pp-reveal pp-reveal--delay3">
+              <a class="pp-btn pp-btn--primary" href="#demo">
+                Agenda demo del módulo
+                <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="pp-btn pp-btn--ghost" href="#como-funciona">Ver cómo funciona</a>
+            </div>
+          </div>
+
+          <div class="pp-hero-mock is-mock-real pp-reveal pp-reveal--delay2">
+            <div class="pp-cas-hero-v2">
+
+              <div class="pp-cas-chrome">
+                <div class="pp-cas-chrome-dots"><span></span><span></span><span></span></div>
+                <div class="pp-cas-tabs-line">
+                  <span class="is-active">Hoy</span>
+                  <span>Mañana</span>
+                  <span>Semana</span>
+                  <span>Mes</span>
+                </div>
+              </div>
+
+              <!-- KPIs operativos del día — idénticos al mockup de Comedor del
+                   home (Diego 19/05/2026): consumos del día, suscripciones,
+                   recaudación. Sin barras para leer como tira de cifras. -->
+              <div class="pp-cas-kpis-v2">
+                <div class="pp-cas-kpi-v2">
+                  <div class="pp-cas-kpi-v2-lab">Consumos hoy</div>
+                  <div class="pp-cas-kpi-v2-row">
+                    <div class="pp-cas-kpi-v2-num"><span class="pp-counter" id="ppCasConsumos" data-counter-to="184">184</span></div>
+                  </div>
+                </div>
+                <div class="pp-cas-kpi-v2">
+                  <div class="pp-cas-kpi-v2-lab">Suscripciones</div>
+                  <div class="pp-cas-kpi-v2-row">
+                    <div class="pp-cas-kpi-v2-num">198</div>
+                  </div>
+                </div>
+                <div class="pp-cas-kpi-v2">
+                  <div class="pp-cas-kpi-v2-lab">Recaudado este mes</div>
+                  <div class="pp-cas-kpi-v2-row">
+                    <div class="pp-cas-kpi-v2-num" id="ppCasRecaudado">$4.280.000</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Elemento dominante: conciliación automática de pagos en vivo
+                   (decisión Diego). Reutiliza el lenguaje visual del panel de
+                   "Cómo funciona": filas pp-cas-tx, "Asignado a [familia]" y los
+                   chips de match. La 1ª fila marcada como nueva / en vivo. -->
+              <div class="pp-cas-feed-v2">
+                <div class="pp-cas-panel-v2">
+                  <div class="pp-cas-panel-v2-head">
+                    <div>
+                      <div class="pp-cas-panel-v2-title">Pagos · se concilian solos</div>
+                      <div class="pp-cas-panel-v2-sub">Hoy 31 may · <span id="ppCasConc">4</span> conciliados · deuda al cierre $0</div>
+                    </div>
+                    <span class="pp-cas-panel-v2-live">En vivo</span>
+                  </div>
+
+                  <div class="pp-cas-panel-v2-body">
+                    <div class="pp-cas-tx pp-cas-tx--new">
+                      <div class="pp-cas-tx-icon">BCh</div>
+                      <div class="pp-cas-tx-body">
+                        <div class="pp-cas-tx-row1">
+                          <span class="pp-cas-tx-amt">$25.000</span>
+                          <span class="pp-cas-tx-time">12:38 · hace 2s</span>
+                        </div>
+                        <div class="pp-cas-tx-detail">
+                          Transferencia · Glosa <strong>"Comedor Sofía 5°B"</strong>
+                        </div>
+                        <div class="pp-cas-tx-status">
+                          <span class="pp-cas-tx-status-icon">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                          </span>
+                          Asignado a <strong style="margin-left:2px;color:var(--c-deep);">Sofía Martínez · 5°B</strong>
+                        </div>
+                        <div class="pp-cas-match-chips">
+                          <span class="pp-cas-match-chip">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                            Glosa
+                          </span>
+                          <span class="pp-cas-match-chip">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                            RUT vinculado
+                          </span>
+                          <span class="pp-cas-match-chip">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                            Histórico match
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="pp-cas-tx">
+                      <div class="pp-cas-tx-icon pp-cas-tx-icon--wp">Webpay</div>
+                      <div class="pp-cas-tx-body">
+                        <div class="pp-cas-tx-row1">
+                          <span class="pp-cas-tx-amt">$50.000</span>
+                          <span class="pp-cas-tx-time">12:24</span>
+                        </div>
+                        <div class="pp-cas-tx-detail">
+                          Recarga app · Familia <strong>Rojas</strong>
+                        </div>
+                        <div class="pp-cas-tx-status">
+                          <span class="pp-cas-tx-status-icon">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                          </span>
+                          Asignado a <strong style="margin-left:2px;color:var(--c-deep);">Joaquín Rojas · 7°A</strong>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="pp-cas-tx">
+                      <div class="pp-cas-tx-icon">BCi</div>
+                      <div class="pp-cas-tx-body">
+                        <div class="pp-cas-tx-row1">
+                          <span class="pp-cas-tx-amt">$25.000</span>
+                          <span class="pp-cas-tx-time">11:42</span>
+                        </div>
+                        <div class="pp-cas-tx-detail">
+                          Transferencia · <strong>Familia González</strong>
+                        </div>
+                        <div class="pp-cas-tx-status">
+                          <span class="pp-cas-tx-status-icon">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>
+                          </span>
+                          Asignado a <strong style="margin-left:2px;color:var(--c-deep);">Mateo González · 4°A</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         2 · STAT BAR · credibilidad
+    ════════════════════════════════════════════ -->
+    <section class="pp-statbar pp-reveal">
+      <div class="pp-statbar-inner">
+        <div class="pp-stat">
+          <span class="pp-stat-num">+15.000</span>
+          <span class="pp-stat-lab"><strong>familias</strong>usan Tap In hoy</span>
+        </div>
+        <div class="pp-stat">
+          <span class="pp-stat-num">0</span>
+          <span class="pp-stat-lab"><strong>deuda al cierre</strong>política prepago activable</span>
+        </div>
+        <div class="pp-stat">
+          <span class="pp-stat-num">2–3</span>
+          <span class="pp-stat-lab"><strong>semanas</strong>de implementación</span>
+        </div>
+        <div class="pp-stat">
+          <span class="pp-stat-num">100%</span>
+          <span class="pp-stat-lab"><strong>conciliación</strong>automática</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         3 · BENEFICIOS · 4 dolores resueltos (fusiona Problemas + Cómo funciona)
+         Ancla #como-funciona conservada (botón "Ver cómo funciona" del hero).
+    ════════════════════════════════════════════ -->
+    <section class="pp-section pp-section--alt pp-bnf" id="como-funciona">
+      <div class="container">
+        <div class="pp-section-head pp-bnf-head pp-reveal">
+          <span class="section-kicker eco-kicker"><span class="kicker-dot"></span> EL MÓDULO POR DENTRO</span>
+          <h2 class="prodv6-closing-title">
+            <span class="cn-em">Cuatro dolores del comedor,</span>
+            <span class="cn-2">resueltos <strong style="display:inline">solos</strong></span>
+          </h2>
+        </div>
+
+        <div class="pp-how">
+
+          <!-- 1 · CONCILIACIÓN -->
+          <div class="pp-how-block pp-reveal">
+            <div class="pp-how-copy">
+              <span class="pp-bnf-kicker">Conciliación</span>
+              <p class="pp-bnf-pain">Reviso las transferencias una por una y las traspaso a una planilla, todos los días.</p>
+              <h3 class="pp-how-title">El comprobante <span class="hl">se asigna solo.</span></h3>
+              <p class="pp-how-text">Llega el comprobante y se asigna solo a la familia correcta. <strong>El operador no concilia nada.</strong></p>
+              <div class="pp-how-meta">
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Transbank + transferencia</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reconocimiento automático</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cero planillas</span>
+              </div>
+            </div>
+            <div class="pp-how-mock">
+              <div class="pp-zoom" data-zoom>
+                <div class="pp-zoom-stack">
+                  <span class="pp-zoom-ghost" aria-hidden="true"></span>
+                  <div class="pp-zoom-card pp-zoom-card--concilia is-matching" data-kind="concilia">
+                    <div class="pzc-head">
+                      <span class="pzc-live"><i></i>Conciliación en vivo</span>
+                      <span class="pzc-count"><strong id="pzcCount">142</strong> hoy</span>
+                    </div>
+                    <div class="pzc-active">
+                      <div class="pzc-active-top">
+                        <span class="pzc-bank" id="pzcBank">BEst</span>
+                        <div class="pzc-active-mid">
+                          <span class="pzc-amt" id="pzcAmt">$30.000</span>
+                          <span class="pzc-glosa" id="pzcGlosa">Glosa “Almuerzo Benja 3°B”</span>
+                        </div>
+                        <span class="pzc-state" id="pzcState">Analizando…</span>
+                      </div>
+                      <div class="pzc-sigs">
+                        <span class="pzc-sig" data-i="0"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>Glosa</span>
+                        <span class="pzc-sig" data-i="1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>RUT vinculado</span>
+                        <span class="pzc-sig" data-i="2"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>Histórico</span>
+                      </div>
+                      <div class="pzc-assigned">
+                        <span class="pzc-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span>
+                        Asignado a <strong id="pzcFam">Familia Soto · 3°B</strong>
+                      </div>
+                    </div>
+                    <div class="pzc-recent" id="pzcRecent">
+                      <div class="pzc-recent-row"><span class="pzc-recent-bank">Webpay</span><span class="pzc-recent-fam">Familia Rojas · 7°A</span><span class="pzc-recent-amt">$50.000</span></div>
+                      <div class="pzc-recent-row"><span class="pzc-recent-bank">BCi</span><span class="pzc-recent-fam">Familia González · 4°A</span><span class="pzc-recent-amt">$25.000</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 · VALIDACIONES (sin biometría) -->
+          <div class="pp-how-block pp-how-block--reverse pp-reveal">
+            <div class="pp-how-copy">
+              <span class="pp-bnf-kicker">Validaciones</span>
+              <p class="pp-bnf-pain">No tengo cómo evitar que un alumno pase sin haber pagado.</p>
+              <h3 class="pp-how-title">El ticket se valida <span class="hl">en el momento.</span></h3>
+              <p class="pp-how-text">El sistema valida el ticket y autoriza el consumo. <strong>La decisión la toma el sistema, no el operador.</strong></p>
+              <div class="pp-how-meta">
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ticket digital o QR</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Validación en tiempo real</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Registro certificable</span>
+              </div>
+            </div>
+            <div class="pp-how-mock">
+              <div class="pp-zoom" data-zoom>
+                <div class="pp-zoom-stack">
+                  <span class="pp-zoom-ghost" aria-hidden="true"></span>
+                  <div class="pp-zoom-card pp-zoom-card--valida is-scanning" data-kind="valida">
+                    <div class="pzv-bar">
+                      <span class="pzv-bar-l"><i></i>Comedor · validación</span>
+                      <span class="pzv-clock" id="pzvClock">12:38:04</span>
+                    </div>
+                    <div class="pzv-stage">
+                      <span class="pzv-scan" aria-hidden="true"></span>
+                      <div class="pzv-id">
+                        <span class="pzv-avatar" id="pzvAvatar">SM</span>
+                        <div class="pzv-id-txt">
+                          <div class="pzv-name" id="pzvName">Sofía Martínez</div>
+                          <div class="pzv-sub" id="pzvSub">5°B · Menú del día</div>
+                        </div>
+                        <span class="pzv-tag" id="pzvTag">Ticket digital</span>
+                      </div>
+                      <div class="pzv-result" id="pzvResult">
+                        <span class="pzv-result-ic">
+                          <svg class="pzv-ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6"/></svg>
+                          <svg class="pzv-ic-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                        </span>
+                        <span class="pzv-result-txt" id="pzvResultTxt">Validado</span>
+                        <span class="pzv-result-sub" id="pzvResultSub">Ticket descontado · le quedan 4</span>
+                      </div>
+                    </div>
+                    <div class="pzv-foot">
+                      <span class="pzv-foot-item">Validados hoy <strong id="pzvCount">184</strong></span>
+                      <span class="pzv-foot-item pzv-foot-live"><i></i>en tiempo real</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 · WALLET -->
+          <div class="pp-how-block pp-reveal">
+            <div class="pp-how-copy">
+              <span class="pp-bnf-kicker">Wallet</span>
+              <p class="pp-bnf-pain">Paso el recreo manejando efectivo y entregando vueltos.</p>
+              <h3 class="pp-how-title">Carga saldo, <span class="hl">se descuenta solo.</span></h3>
+              <p class="pp-how-text">El apoderado carga saldo y se descuenta solo en cada consumo, como un kiosco digital. <strong>Sin efectivo.</strong></p>
+              <div class="pp-how-meta">
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Saldo recargable</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Descuento automático</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cero efectivo</span>
+              </div>
+            </div>
+            <div class="pp-how-mock">
+              <div class="pp-zoom" data-zoom>
+                <div class="pp-zoom-stack">
+                  <span class="pp-zoom-ghost" aria-hidden="true"></span>
+                  <div class="pp-zoom-card pp-zoom-card--wallet" data-kind="wallet">
+                    <div class="pzw-head">
+                      <span class="pzw-ic">
+                        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="15" height="11" rx="2.5"/><path d="M2.5 8.5h15"/><circle cx="14" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      </span>
+                      <div class="pzw-head-id">
+                        <div class="pzw-lab">Wallet · Sofía Martínez</div>
+                        <div class="pzw-sub">5°B · Comedor</div>
+                      </div>
+                      <span class="pzw-flag" id="pzwFlag">Activo</span>
+                    </div>
+                    <div class="pzw-amt">$<span id="pzwNum">12.500</span></div>
+                    <div class="pzw-bar"><div class="pzw-bar-fill" id="pzwBarFill" style="width:56%"></div></div>
+                    <div class="pzw-ledger" id="pzwLedger">
+                      <div class="pzw-row"><span class="pzw-row-ic">−</span><span class="pzw-row-lab">Menú del día</span><span class="pzw-row-amt">−$2.500</span></div>
+                      <div class="pzw-row"><span class="pzw-row-ic">−</span><span class="pzw-row-lab">Menú del día</span><span class="pzw-row-amt">−$2.500</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 · COBRANZA (pliega predicción de demanda en la línea de apoyo) -->
+          <div class="pp-how-block pp-how-block--reverse pp-reveal">
+            <div class="pp-how-copy">
+              <span class="pp-bnf-kicker">Cobranza</span>
+              <p class="pp-bnf-pain">Empiezo cada mes persiguiendo a los apoderados uno por uno.</p>
+              <h3 class="pp-how-title">El apoderado recarga <span class="hl">antes de quedar en cero.</span></h3>
+              <p class="pp-how-text">Cuando quedan pocos tickets o el saldo baja, el apoderado recibe un <strong>aviso automático y recarga solo.</strong></p>
+              <div class="pp-how-meta">
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Avisos automáticos</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Recarga en 1 toque</span>
+                <span class="pp-how-chip"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sin recordatorios manuales</span>
+              </div>
+              <p class="pp-bnf-support">Con la compra anticipada, el colegio sabe los almuerzos pagados — <strong>cero desperdicio.</strong></p>
+            </div>
+            <div class="pp-how-mock">
+              <div class="pp-zoom" data-zoom>
+                <div class="pp-zoom-stack">
+                  <span class="pp-zoom-ghost" aria-hidden="true"></span>
+                  <div class="pp-zoom-card pp-zoom-card--cobranza" data-kind="cobranza">
+                    <div class="pzo-head">
+                      <div class="pzo-head-id">
+                        <div class="pzo-lab">Tickets · Sofía Martínez</div>
+                        <div class="pzo-sub">Comedor · marzo</div>
+                      </div>
+                      <div class="pzo-tickets" id="pzoTicketsWrap"><strong id="pzoTickets">5</strong><span>restantes</span></div>
+                    </div>
+                    <div class="pzo-alert" id="pzoAlert">
+                      <span class="pzo-alert-ic">T</span>
+                      <div class="pzo-alert-body">
+                        <div class="pzo-alert-text" id="pzoAlertText">Quedan <strong>2 almuerzos</strong> de Sofía.</div>
+                        <div class="pzo-alert-meta"><span class="pzo-sent" id="pzoSent"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg>Enviado</span><span class="pzo-alert-cta">recarga en 1 toque</span></div>
+                      </div>
+                    </div>
+                    <div class="pzo-demand">
+                      <div class="pzo-demand-head"><span>Almuerzos pagados · semana</span><strong id="pzoDemandTot">128</strong></div>
+                      <div class="pzo-demand-bars" id="pzoBars">
+                        <span style="--h:52%"><i></i>L</span>
+                        <span style="--h:34%"><i></i>M</span>
+                        <span style="--h:72%"><i></i>X</span>
+                        <span style="--h:58%"><i></i>J</span>
+                        <span style="--h:44%"><i></i>V</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- pp-final block removed (Diego, reunión 19/05/2026): el formulario de demo
+         está justo abajo en la misma página, no necesita CTA duplicado -->
+
+  </main>
+
+  <!-- BG DARK STACK -->
+  <div class="bg-dark-stack">
+
+  <!-- FORMULARIO DEMO -->
+  <section class="section-contacto" id="demo" data-nav-theme="dark">
+    <div class="contacto-bg">
+      <div class="contacto-orb contacto-orb--1"></div>
+      <div class="contacto-orb contacto-orb--2"></div>
+      <div class="contacto-grid"></div>
+    </div>
+    <div class="container">
+      <div class="contacto-inner">
+        <div class="contacto-left">
+          <span class="section-kicker kicker-light">
+            <span class="kicker-dot"></span> Demo del módulo Comedor Escolar
+          </span>
+          <h2 class="contacto-title">El comedor digital,<br />en vivo, sobre tu colegio</h2>
+          <p class="contacto-subhead">30 minutos en Google Meet. Llegamos con datos de tu institución y te mostramos cómo se opera la validación, el cobro y la predicción de demanda en tu realidad.</p>
+
+          <ol class="contacto-steps">
+            <li class="contacto-step"><span class="step-num">01</span><div class="step-body"><strong>Configuramos con tus datos</strong><span>Tu cantidad de cursos, alumnos y método de cobro actual.</span></div></li>
+            <li class="contacto-step"><span class="step-num">02</span><div class="step-body"><strong>Demo del panel del operador</strong><span>Te mostramos la app del apoderado, la conciliación y la validación en el comedor.</span></div></li>
+            <li class="contacto-step"><span class="step-num">03</span><div class="step-body"><strong>Implementación en 2–3 semanas</strong><span>Onboarding asistido, migración de datos y soporte continuo.</span></div></li>
+          </ol>
+
+          <div class="contacto-trust">
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> +15.000 familias activas</div>
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> Cero efectivo · cero deuda</div>
+            <div class="trust-item"><span class="trust-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span> Sin contratos forzados</div>
+          </div>
+        </div>
+
+        <div class="contacto-right">
+          <div class="form-card">
+            <div class="form-card-glow" aria-hidden="true"></div>
+            <div class="form-card-corner form-card-corner--tl" aria-hidden="true"></div>
+            <div class="form-card-corner form-card-corner--br" aria-hidden="true"></div>
+
+            <div class="form-card-header">
+              <span class="form-badge"><span class="form-badge-pulse" aria-hidden="true"></span> Cupos disponibles esta semana</span>
+              <h3 class="form-card-title">Reserva tu demo</h3>
+              <p class="form-card-sub">Toma 1 minuto. Te respondemos hoy.</p>
+            </div>
+
+            <form class="demo-form" id="demoForm" action="https://formsubmit.co/ajax/agus.avendano@gmail.com" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="Nueva solicitud de demo · Comedor Escolar — Tap In Landing">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="modulo" value="Comedor Escolar">
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo institucional</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></span>
+                  <input type="email" id="email" name="email" placeholder="director@colegio.cl" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="colegio">Nombre del colegio</label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/><path d="M10 11h0M14 11h0"/></svg></span>
+                  <input type="text" id="colegio" name="colegio" placeholder="Colegio XYZ" autocomplete="organization" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cargoTrigger">Cargo</label>
+                <div class="custom-select" id="cargoSelect" data-placeholder="Selecciona tu cargo">
+                  <button type="button" class="custom-select-trigger" id="cargoTrigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cargoTrigger">
+                    <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>
+                    <span class="custom-select-value">Selecciona tu cargo</span>
+                    <span class="input-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+                  </button>
+                  <ul class="custom-select-options" role="listbox" aria-labelledby="cargoTrigger" tabindex="-1">
+                    <li class="custom-select-option" role="option" data-value="Operador/a del comedor escolar" tabindex="-1"><span class="option-text">Operador/a del comedor escolar</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Director/a" tabindex="-1"><span class="option-text">Director/a</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Encargado/a administrativo/a" tabindex="-1"><span class="option-text">Encargado/a administrativo/a</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                    <li class="custom-select-option" role="option" data-value="Otro" tabindex="-1"><span class="option-text">Otro</span><span class="option-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 5"/></svg></span></li>
+                  </ul>
+                  <input type="hidden" id="cargo" name="cargo" required value="">
+                </div>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <span class="btn-submit-shine" aria-hidden="true"></span>
+                <span class="btn-submit-label">Quiero ver la demo</span>
+                <span class="btn-submit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg></span>
+                <span class="btn-submit-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-error" id="formError" role="alert" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span class="form-error-text">Hubo un problema enviando el formulario. Inténtalo de nuevo.</span></p>
+              <p class="form-micro"><svg class="form-micro-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Tu información viaja cifrada. No la compartimos.</p>
+            </form>
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              <div class="success-icon" aria-hidden="true"><svg class="success-svg" viewBox="0 0 64 64"><circle class="success-circle" cx="32" cy="32" r="28"/><path class="success-check" d="M19 33 l9 9 l17 -18"/></svg></div>
+              <h3>¡Listo! Te contactamos pronto.</h3>
+              <p>Recibirás un correo de confirmación en los próximos minutos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" data-nav-theme="dark">
+    <div class="footer-bg" aria-hidden="true">
+      <div class="footer-dots"></div>
+      <div class="footer-divider"></div>
+      <div class="footer-beam"></div>
+      <div class="footer-horizon"></div>
+    </div>
+
+    <div class="container footer-inner">
+      <div class="footer-col footer-col--brand">
+        <a href="index.html" class="footer-brand" aria-label="Tap In — inicio">
+          <img src="img/wordmark_tapin.svg" alt="tap in" class="footer-wordmark" />
+        </a>
+        <p class="footer-tagline">La plataforma que conecta directores, apoderados, alumnos y colaboradores en un solo ecosistema.</p>
+        <div class="footer-locale"><span class="locale-dot" aria-hidden="true"></span> Hecho en Chile · Operando en LATAM</div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Soluciones</h4>
+        <a class="footer-link" href="comedor-escolar.html">Comedor Escolar</a>
+        <a class="footer-link" href="centro-de-padres.html">Centro de Padres</a>
+        <a class="footer-link" href="ligas-y-talleres.html">Ligas y Talleres</a>
+        <a class="footer-link" href="gestion-de-proveedores.html">Gestión de Proveedores</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Empresa</h4>
+        <a class="footer-link" href="empresa.html">Sobre Tap In</a>
+        <a class="footer-link" href="empresa.html#equipo">Equipo</a>
+        <a class="footer-link" href="index.html#colegios">Casos</a>
+        <a class="footer-link" href="index.html#objeciones">Preguntas frecuentes</a>
+        <a class="footer-link" href="#demo">Solicitar demo</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading"><span class="heading-accent" aria-hidden="true"></span>Contacto</h4>
+        <a class="footer-link" href="mailto:hola@tapin.cl">hola@tapin.cl</a>
+        <a class="footer-link" href="#demo">Agenda una llamada</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copy">© 2026 Tap In SpA. Todos los derechos reservados.</span>
+        <div class="footer-legal"><a href="#">Términos</a><span aria-hidden="true">·</span><a href="privacidad.html">Privacidad</a><span aria-hidden="true">·</span><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  </div><!-- /.bg-dark-stack -->
+
+  <script src="js/main.js?v=20260601e"></script>
+</body>
+</html>
